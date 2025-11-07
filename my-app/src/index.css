@@ -1,0 +1,95 @@
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.fs-15{
+  font-size: 15px;
+}
+
+.card-animate {
+  -webkit-transition: all 0.4s;
+  transition: all 0.4s;
+}
+.card-animate:hover {
+  -webkit-transform: translateY(calc(-1.5rem / 5));
+  transform: translateY(calc(-1.5rem / 5));
+  -webkit-box-shadow: 0 5px 10px rgba(30, 32, 37, 0.12);
+  box-shadow: 0 5px 10px rgba(30, 32, 37, 0.12);
+}
+
+.hover:card-shadow{
+  -webkit-box-shadow: 0 5px 10px rgba(30, 32, 37, 0.12);
+  box-shadow: 0 5px 10px rgba(30, 32, 37, 0.12);
+}
+
+.price::before {
+  content: '$ ';
+  vertical-align: center;
+}
+
+.discount-price{
+  text-decoration: line-through;
+}
+
+.w-25{
+  width: 23.65%;
+  min-width: 23.65%;
+}
+
+.d-inline{
+  display: inline-block;
+}
+
+
+.text-2-line {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  min-height: 40px;
+}
+
+
+.avatar-small {
+  width: 65px;
+  height: 65px;
+  border-radius: 50%;
+}
+
+.avatar-circle {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+}
+
+.pointer {
+  cursor: pointer;
+}
+
+.vertical-divider {
+  border-left: 1px solid #ccc;
+  height: 20px;
+  margin: 0 8px;
+}
+
+.img-custom{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}

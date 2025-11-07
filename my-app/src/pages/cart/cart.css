@@ -1,0 +1,22 @@
+.img-container {
+  width: 75px;
+  min-width: 75px;
+  height: 75px;
+}
+
+.cart-header {
+  top: 1rem;
+}
+
+.pt-yus {
+  margin-top: 100px;
+}
+
+.heder {
+  background-color: white;
+}
+
+#dropdown{
+  inset: 0px auto auto -50px !important;
+}
+

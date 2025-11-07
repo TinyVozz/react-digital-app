@@ -1,0 +1,11 @@
+.product-tags{
+    border-top: 1px solid #333;
+    border-bottom: 1px solid #333;
+    padding: 7px 0;
+    font-size: 15px;
+}
+
+.left-custom{
+    width: 100px;
+    min-width: 100px;
+}
